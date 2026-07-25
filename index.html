@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ============================================================
+       NorthPeak Digital — Premium Agency Website
+       Version: 1.0.0
+       ============================================================ -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="NorthPeak Digital — We build premium digital experiences that drive growth. Web development, UI/UX design, SEO, branding, and performance optimization." />
+  <meta name="keywords" content="digital agency, web development, UI UX design, SEO, branding, digital marketing" />
+  <meta name="author" content="NorthPeak Digital" />
+  <meta name="theme-color" content="#0a0e1a" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="NorthPeak Digital — Digital Experiences That Drive Growth" />
+  <meta property="og:description" content="Premium digital agency specializing in web development, design, and digital strategy." />
+  <meta property="og:type" content="website" />
+
+  <title>NorthPeak Digital — Digital Experiences That Drive Growth</title>
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="#" class="nav-logo" aria-label="NorthPeak Digital home">
+        <span class="logo-icon" aria-hidden="true">N</span>
+        NorthPeak
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks" role="menubar">
+        <a href="#services" role="menuitem">Services</a>
+        <a href="#results" role="menuitem">Results</a>
+        <a href="#pricing" role="menuitem">Pricing</a>
+        <a href="#contact" role="menuitem">Contact</a>
+        <a href="#contact" class="nav-cta" role="menuitem">Get Started</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO SECTION
+       ============================================================ -->
+  <section class="hero" id="hero" aria-label="Hero">
+    <!-- Abstract animated background -->
+    <div class="hero-bg" aria-hidden="true">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot" aria-hidden="true"></span>
+          Now accepting new projects for 2026
+        </div>
+
+        <h1 class="hero-title">
+          We Build <span class="accent">Digital Experiences</span> That Drive Growth.
+        </h1>
+
+        <p class="hero-description">
+          NorthPeak Digital partners with ambitious brands to craft stunning websites,
+          data-driven strategies, and experiences that convert visitors into loyal customers.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary" id="cta-start-project">
+            Start Your Project
+            <!-- Arrow icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="#results" class="btn btn-secondary" id="cta-view-portfolio">
+            View Portfolio
+          </a>
+        </div>
+      </div>
+
+      <!-- Animated orbital graphic -->
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-graphic">
+          <div class="ring ring-1"><span class="ring-dot"></span></div>
+          <div class="ring ring-2"><span class="ring-dot"></span></div>
+          <div class="ring ring-3"><span class="ring-dot"></span></div>
+          <div class="center-icon">
+            <!-- Rocket icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 4 0 4 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-4 0-4"/></svg>
+          </div>
+
+          <!-- Floating stat cards -->
+          <div class="hero-float-card card-1">
+            <span class="float-value">98%</span>
+            Client Satisfaction
+          </div>
+          <div class="hero-float-card card-2">
+            <span class="float-value">120+</span>
+            Projects Shipped
+          </div>
+          <div class="hero-float-card card-3">
+            <span class="float-value">5★</span>
+            Average Rating
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SERVICES SECTION
+       ============================================================ -->
+  <section class="section services" id="services" aria-label="Our services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">What We Do</span>
+        <h2 class="section-title">Services Built for Growth</h2>
+        <p class="section-subtitle">
+          From pixel-perfect design to data-driven strategy, our end-to-end
+          services help brands scale with confidence.
+        </p>
+      </div>
+
+      <div class="services-grid reveal-stagger">
+
+        <!-- Service 1 — Web Development -->
+        <article class="service-card reveal" id="service-web-dev">
+          <div class="service-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3>Web Development</h3>
+          <p>High-performance, responsive websites and web apps built with modern tech stacks and clean architecture.</p>
+        </article>
+
+        <!-- Service 2 — UI/UX Design -->
+        <article class="service-card reveal" id="service-uiux">
+          <div class="service-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.376 3.622a1 1 0 0 1 3.002 3.002L7.368 18.635a2 2 0 0 1-.855.506l-2.872.838a.5.5 0 0 1-.62-.62l.838-2.872a2 2 0 0 1 .506-.854z"/></svg>
+          </div>
+          <h3>UI/UX Design</h3>
+          <p>Intuitive interfaces and delightful user experiences that boost engagement, retention, and conversions.</p>
+        </article>
+
+        <!-- Service 3 — SEO Optimization -->
+        <article class="service-card reveal" id="service-seo">
+          <div class="service-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </div>
+          <h3>SEO Optimization</h3>
+          <p>Data-backed SEO strategies that improve organic visibility, drive qualified traffic, and increase rankings.</p>
+        </article>
+
+        <!-- Service 4 — Branding -->
+        <article class="service-card reveal" id="service-branding">
+          <div class="service-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l4 6-10 13L2 9z"/><path d="M11 3 8 9l4 13 4-13-3-6"/><path d="M2 9h20"/></svg>
+          </div>
+          <h3>Branding</h3>
+          <p>Memorable brand identities — from logos and color systems to guidelines — that tell your story with clarity.</p>
+        </article>
+
+        <!-- Service 5 — Digital Marketing -->
+        <article class="service-card reveal" id="service-marketing">
+          <div class="service-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.2 8.4c.5.38.8.97.8 1.6v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V10a2 2 0 0 1 .8-1.6l8-6a2 2 0 0 1 2.4 0l8 6z"/><path d="m22 10-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 10"/></svg>
+          </div>
+          <h3>Digital Marketing</h3>
+          <p>Multi-channel campaigns — PPC, email, social — designed to maximize ROI and accelerate brand growth.</p>
+        </article>
+
+        <!-- Service 6 — Performance Optimization -->
+        <article class="service-card reveal" id="service-perf">
+          <div class="service-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <h3>Performance Optimization</h3>
+          <p>Speed audits, Core Web Vitals tuning, and infrastructure optimization for blazing-fast load times.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       RESULTS / TESTIMONIALS SECTION
+       ============================================================ -->
+  <section class="section results" id="results" aria-label="Results and testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Proven Results</span>
+        <h2 class="section-title">Trusted by Growing Brands</h2>
+        <p class="section-subtitle">
+          Numbers speak louder than words. Here's the impact we've delivered
+          — and what our clients have to say.
+        </p>
+      </div>
+
+      <!-- Animated statistics -->
+      <div class="stats-row reveal-stagger">
+        <div class="stat-item reveal">
+          <div class="stat-value"><span class="counter" data-target="120">0</span><span class="accent">+</span></div>
+          <div class="stat-label">Projects Delivered</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-value"><span class="counter" data-target="60">0</span><span class="accent">+</span></div>
+          <div class="stat-label">Happy Clients</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-value"><span class="counter" data-target="98">0</span><span class="accent">%</span></div>
+          <div class="stat-label">Satisfaction Rate</div>
+        </div>
+        <div class="stat-item reveal">
+          <div class="stat-value"><span class="counter" data-target="5">0</span><span class="accent">+</span></div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+      </div>
+
+      <!-- Testimonials -->
+      <div class="testimonials-grid reveal-stagger">
+
+        <!-- Testimonial 1 -->
+        <article class="testimonial-card reveal" id="testimonial-1">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-text">
+            "NorthPeak completely transformed our online presence. Our new website loads in under a second and conversions jumped 42% in the first quarter."
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" aria-hidden="true">SJ</div>
+            <div>
+              <div class="testimonial-name">Sarah Jensen</div>
+              <div class="testimonial-company">CEO, Luminary Health</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Testimonial 2 -->
+        <article class="testimonial-card reveal" id="testimonial-2">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-text">
+            "Their team nailed the rebrand. The design system they delivered is cohesive, scalable, and our design velocity has tripled. Truly world-class work."
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" aria-hidden="true">MR</div>
+            <div>
+              <div class="testimonial-name">Marcus Rivera</div>
+              <div class="testimonial-company">CTO, StackForge Inc.</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Testimonial 3 -->
+        <article class="testimonial-card reveal" id="testimonial-3">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-text">
+            "We went from page 4 to top-3 rankings in six months. NorthPeak's SEO expertise is unmatched — they back every recommendation with hard data."
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" aria-hidden="true">AL</div>
+            <div>
+              <div class="testimonial-name">Anika Larsson</div>
+              <div class="testimonial-company">Founder, Greenline Studio</div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PRICING SECTION
+       ============================================================ -->
+  <section class="section pricing" id="pricing" aria-label="Pricing plans">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Pricing</span>
+        <h2 class="section-title">Simple, Transparent Pricing</h2>
+        <p class="section-subtitle">
+          No hidden fees, no surprises. Choose the plan that fits your goals
+          and scale as you grow.
+        </p>
+      </div>
+
+      <div class="pricing-grid reveal-stagger">
+
+        <!-- Starter -->
+        <div class="pricing-card reveal" id="pricing-starter">
+          <div class="pricing-tier">Starter</div>
+          <div class="pricing-price">$1,499 <span>/ project</span></div>
+          <p class="pricing-desc">Perfect for startups and small businesses launching their first website.</p>
+          <ul class="pricing-features">
+            <li class="pricing-feature">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Up to 5 pages
+            </li>
+            <li class="pricing-feature">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Responsive design
+            </li>
+            <li class="pricing-feature">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Basic SEO setup
+            </li>
+            <li class="pricing-feature">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Contact form integration
+            </li>
+            <li class="pricing-feature">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              2 rounds of revisions
+            </li>
+          </ul>
+          <a href="#contact" class="btn btn-secondary">Get Started</a>
+        </div>
+
+        <!-- Professional (Featured) -->
+        <div class="pricing-card featured reveal" id="pricing-professional">
+          <span class="pricing-badge">Most Popular</span>
+          <div class="pricing-tier">Professional</div>
+          <div class="pricing-price">$3,999 <span>/ project</span></div>
+          <p class="pricing-desc">For growing businesses that need a competitive edge and ongoing support.</p>
+          <ul class="pricing-features">
+            <li class="pricing-feature">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Up to 15 pages
+            </li>
+            <li class="pricing-feature">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Custom UI/UX design
+            </li>
+            <li class="pricing-feature">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Advanced SEO & analytics
+            </li>
+            <li class="pricing-feature">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              CMS integration
+            </li>
+            <li class="pricing-feature">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Performance optimization
+            </li>
+            <li class="pricing-feature">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              30 days post-launch support
+            </li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Get Started</a>
+        </div>
+
+        <!-- Enterprise -->
+        <div class="pricing-card reveal" id="pricing-enterprise">
+          <div class="pricing-tier">Enterprise</div>
+          <div class="pricing-price">$9,999 <span>/ project</span></div>
+          <p class="pricing-desc">Full-service engagements for established brands that demand excellence at scale.</p>
+          <ul class="pricing-features">
+            <li class="pricing-feature">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Unlimited pages
+            </li>
+            <li class="pricing-feature">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Full branding & design system
+            </li>
+            <li class="pricing-feature">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              E-commerce / web app
+            </li>
+            <li class="pricing-feature">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Dedicated project manager
+            </li>
+            <li class="pricing-feature">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Priority support & SLA
+            </li>
+            <li class="pricing-feature">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              90 days post-launch support
+            </li>
+          </ul>
+          <a href="#contact" class="btn btn-secondary">Contact Sales</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT SECTION
+       ============================================================ -->
+  <section class="section contact" id="contact" aria-label="Contact us">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Get In Touch</span>
+        <h2 class="section-title">Let's Build Something Great</h2>
+        <p class="section-subtitle">
+          Ready to elevate your digital presence? Send us a message and
+          we'll get back to you within 24 hours.
+        </p>
+      </div>
+
+      <div class="contact-wrapper">
+        <!-- Info column -->
+        <div class="contact-info reveal">
+          <h3>Why work with us?</h3>
+          <p>
+            We combine creative excellence with technical precision to deliver
+            results that matter. Every project starts with understanding your
+            goals and ends with measurable outcomes.
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-detail">
+              <div class="contact-detail-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.2 8.4c.5.38.8.97.8 1.6v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V10a2 2 0 0 1 .8-1.6l8-6a2 2 0 0 1 2.4 0l8 6z"/><path d="m22 10-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 10"/></svg>
+              </div>
+              <div>
+                <div class="contact-detail-label">Email</div>
+                <div class="contact-detail-text">hello@northpeakdigital.com</div>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <div class="contact-detail-label">Location</div>
+                <div class="contact-detail-text">San Francisco, CA</div>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <div class="contact-detail-label">Response Time</div>
+                <div class="contact-detail-text">Within 24 hours</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact form -->
+        <form class="contact-form reveal" id="contactForm" novalidate aria-label="Contact form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contactName">Full Name <span aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="contactName"
+                name="name"
+                class="form-input"
+                placeholder="John Doe"
+                required
+                autocomplete="name"
+                aria-required="true"
+              />
+              <p class="form-error-msg" id="nameError" role="alert">Please enter your name.</p>
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Email Address <span aria-hidden="true">*</span></label>
+              <input
+                type="email"
+                id="contactEmail"
+                name="email"
+                class="form-input"
+                placeholder="john@company.com"
+                required
+                autocomplete="email"
+                aria-required="true"
+              />
+              <p class="form-error-msg" id="emailError" role="alert">Please enter a valid email address.</p>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="contactCompany">Company</label>
+            <input
+              type="text"
+              id="contactCompany"
+              name="company"
+              class="form-input"
+              placeholder="Your company name"
+              autocomplete="organization"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="contactMessage">Message <span aria-hidden="true">*</span></label>
+            <textarea
+              id="contactMessage"
+              name="message"
+              class="form-input"
+              placeholder="Tell us about your project…"
+              required
+              aria-required="true"
+            ></textarea>
+            <p class="form-error-msg" id="messageError" role="alert">Please enter a message.</p>
+          </div>
+
+          <button type="submit" class="btn btn-primary" id="contactSubmit">
+            Send Message
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+
+          <div class="form-success" id="formSuccess" role="status">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            Thank you! Your message has been sent successfully. We'll be in touch soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer" id="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand column -->
+        <div class="footer-brand">
+          <a href="#" class="nav-logo" aria-label="NorthPeak Digital home">
+            <span class="logo-icon" aria-hidden="true">N</span>
+            NorthPeak
+          </a>
+          <p>We build premium digital experiences that drive growth for ambitious brands worldwide.</p>
+          <div class="footer-socials">
+            <!-- Twitter / X -->
+            <a href="#" class="footer-social-link" aria-label="Follow us on X (Twitter)">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.733 16h4.267l-11.733 -16z"/><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/></svg>
+            </a>
+            <!-- LinkedIn -->
+            <a href="#" class="footer-social-link" aria-label="Follow us on LinkedIn">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <!-- GitHub -->
+            <a href="#" class="footer-social-link" aria-label="Follow us on GitHub">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+            </a>
+            <!-- Dribbble -->
+            <a href="#" class="footer-social-link" aria-label="Follow us on Dribbble">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M19.13 5.09C15.22 9.14 10 10.44 2.25 10.94"/><path d="M21.75 12.84c-6.62-1.41-12.14 1-16.38 6.32"/><path d="M8.56 2.75c4.37 6 6 9.42 8 17.72"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#results">Results</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#service-web-dev">Web Development</a></li>
+            <li><a href="#service-uiux">UI/UX Design</a></li>
+            <li><a href="#service-seo">SEO Optimization</a></li>
+            <li><a href="#service-branding">Branding</a></li>
+          </ul>
+        </div>
+
+        <!-- Company -->
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 NorthPeak Digital. All rights reserved.</p>
+        <p class="footer-credit">Built for <a href="https://digitalheroesco.com/" target="_blank" rel="noopener noreferrer"><span>Digital Heroes</span></a> Training Task</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
